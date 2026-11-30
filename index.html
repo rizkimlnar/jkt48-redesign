@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JKT48 Redesign Concept</title>
+    <link rel="icon" type="image/png" href="image/Logo/JKT48.svg.webp">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="nav">
+        <div class="nav__inner">
+
+            <a href="#" class="nav__brand">
+        <img class="nav__logo" src="image/Logo/logo-white.webp" alt="JKT48">
+        <span class="nav__official">Official<br>Site</span>
+        </a>
+            <nav class="nav__menu" aria-label="Menu utama">
+                <a href="#news"><b>NEWS</b><small>ニュース</small></a>
+                <a href="#schedule"><b>SCHEDULE</b><small>スケジュール</small></a>
+                <a href="#member"><b>MEMBER</b><small>メンバー</small></a>
+                <a href="#theater"><b>THEATER</b><small>劇場</small></a>
+                <a href="#fanclub"><b>FANCLUB</b><small>ファンクラブ</small></a>
+            </nav>
+
+            <div class="nav__actions">
+                <a href="#" class="btn btn--outline">LOGIN</a>
+                <a href="#" class="btn btn--solid">SIGN UP</a>
+                <button type="button" class="nav__lang" aria-label="Bahasa">
+                    <span class="nav__flag"></span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor"
+                         stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M6 9l6 6 6-6"/>
+                    </svg>
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <!-- BANNER CAROUSEL -->
+    <section class="hero" aria-label="Banner">
+        <div class="hero__viewport" id="hero-viewport">
+            <div class="hero__track" id="hero-track">
+                <div class="slide"><img src="image/banner/JKT48V-Announcement-Trailer-0-24-screenshot.png" alt="Banner 1"></div>
+                <div class="slide"><img src="image/banner/Valkyrie JKT48 Team Portrait.png" alt="Banner 2"></div>
+                <div class="slide"><img src="image/OFC.png"></div>
+                <div class="slide"><img src="image/banner/gen15.png" alt="Banner 4"></div>
+                <div class="slide"><img src="image/banner/request hours.jpg" alt="Banner 5"></div>
+            </div>
+        </div>
+
+        <div class="hero__dots" id="hero-dots"></div>
+    </section>
+
+
+    <!-- VIDEO -->
+<section class="video" id="video">
+
+    <div class="waves" aria-hidden="true">
+    <svg class="wave wave--red" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 110 Q240 10 480 110 T960 110 T1440 110 V800 H0 Z"/>
+    </svg>
+    <svg class="wave wave--pink" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 120 Q180 20 360 120 T720 120 T1080 120 T1440 120 V800 H0 Z"/>
+    </svg>
+    <svg class="wave wave--white" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 130 Q180 40 360 130 T720 130 T1080 130 T1440 130 V800 H0 Z"/>
+    </svg>
+</div>
+
+    <!-- Gelombang: lapisan pink di belakang, putih di depan -->
+    <div class="waves" aria-hidden="true">
+    <svg class="wave wave--red" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 110 Q240 10 480 110 T960 110 T1440 110 V800 H0 Z"/>
+    </svg>
+    <svg class="wave wave--pink" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 120 Q180 20 360 120 T720 120 T1080 120 T1440 120 V800 H0 Z"/>
+    </svg>
+    <svg class="wave wave--white" viewBox="0 0 1440 800" preserveAspectRatio="none">
+        <path d="M0 130 Q180 40 360 130 T720 130 T1080 130 T1440 130 V800 H0 Z"/>
+    </svg>
+</div>
+
+    <div class="video__head">
+        <h2 class="video__title">VIDEO</h2>
+        <span class="video__sub">ビデオ</span>
+    </div>
+
+    <div class="video__viewport" id="video-viewport">
+        <div class="video__track" id="video-track"></div>
+    </div>
+
+    <div class="video__dots" id="video-dots"></div>
+</section>
+
+
+    <!-- NEWS -->
+<section class="news" id="news">
+    <div class="wrap">
+        <div class="sec-head sec-head--row">
+            <h2 class="sec-title">NEWS</h2>
+            <a href="#" class="view-all">VIEW ALL</a>
+        </div>
+
+        <ul class="news__list">
+            <li>
+                <a href="#" class="news-card">
+                    <span class="news-card__meta">
+                        <span class="tag tag--birthday">BIRTHDAY</span>
+                        <time>14.05.2024</time>
+                    </span>
+                    <span class="news-card__title">Pengumuman Mengenai Birthday 2-Shot Azizi Asadel dengan Chekicha</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="news-card">
+                    <span class="news-card__meta">
+                        <span class="tag tag--event">EVENT</span>
+                        <time>08.05.2024</time>
+                    </span>
+                    <span class="news-card__title">Pengumuman Mengenai Stage Activity dan Mini-Live Performance di Personal Meet &amp; Greet Festival 2024 "Spring Has Come"</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="news-card">
+                    <span class="news-card__meta">
+                        <span class="tag tag--event">EVENT</span>
+                        <time>07.05.2024</time>
+                    </span>
+                    <span class="news-card__title">Pengumuman Mengenai Sesi Meet and Greet Pengganti Callista Alifia</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" class="news-card">
+                    <span class="news-card__meta">
+                        <span class="tag tag--other">OTHER</span>
+                        <time>05.05.2024</time>
+                    </span>
+                    <span class="news-card__title">Informasi Mengenai Refund Tiket Meet &amp; Greet dan Two Shot Amanda Sukma dan Indira Seruni pada SPRING HAS COME - JKT48 Personal Meet and Greet &amp; 2-Shot Festival 2024</span>
+                </a>
+            </li>
+        </ul>
+    </div>
+</section>
+
+<!-- SCHEDULE + MEMBER (latar pink) -->
+<div class="pink-zone">
+
+    <section class="schedule" id="schedule">
+        <div class="wrap">
+            <div class="sec-head sec-head--row">
+                <div class="sec-head">
+                    <h2 class="sec-title">SCHEDULE</h2>
+                    <span class="sec-sub">スケジュール</span>
+                </div>
+                <a href="#" class="view-all">VIEW ALL</a>
+            </div>
+
+            <ul class="schedule__list">
+                <li class="event">
+                    <div class="date date--white"><b>05</b><i>07</i><small>Jumat</small></div>
+                    <a href="#" class="event__card"><span class="event__label">EVENT</span><span class="event__name">Prambanan Jazz Festival</span></a>
+                </li>
+                <li class="event">
+                    <div class="date date--pink"><b>16</b><i>06</i><small>Minggu</small></div>
+                    <a href="#" class="event__card"><span class="event__label">EVENT</span><span class="event__name">Q-One Music 2024</span></a>
+                </li>
+                <li class="event">
+                    <div class="date date--blue"><b>15</b><i>06</i><small>Sabtu</small></div>
+                    <a href="#" class="event__card"><span class="event__label">EVENT</span><span class="event__name">Pesta Bebas Berselancar 2024</span></a>
+                </li>
+                <li class="event">
+                    <div class="date date--pink"><b>19</b><i>06</i><small>Minggu</small></div>
+                    <a href="#" class="event__card"><span class="event__label">EVENT</span><span class="event__name">Vocanight</span></a>
+                </li>
+                <li class="event">
+                    <div class="date date--blue"><b>08</b><i>06</i><small>Sabtu</small></div>
+                    <a href="#" class="event__card"><span class="event__label">EVENT</span><span class="event__name">Vocanight</span></a>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="member" id="member">
+        <div class="wrap">
+            <div class="sec-head">
+                <h2 class="sec-title">MEMBER</h2>
+                <span class="sec-sub">メンバー</span>
+            </div>
+
+            <div class="member__stage">
+                <button type="button" class="arrow arrow--prev" id="member-prev" aria-label="Sebelumnya">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+                </button>
+
+                <ul class="member__grid" id="member-grid"></ul>
+
+                <button type="button" class="arrow arrow--next" id="member-next" aria-label="Berikutnya">
+                    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<!-- FAN CLUB -->
+<section class="fanclub" id="fanclub">
+    <img class="fanclub__img" src="image/OFC.png" alt="JKT48 Official Fan Club">
+
+    <div class="fanclub__btns">
+        <a href="#" class="fc-btn fc-btn--join">JOIN</a>
+        <a href="#" class="fc-btn fc-btn--signup">SIGNUP</a>
+    </div>
+</section>
+
+<!-- SPECIAL LINK + 48 GROUP (satu latar gelombang) -->
+<section class="special" id="special">
+
+    <div class="special__waves" aria-hidden="true">
+        <svg class="swave swave--pink" viewBox="0 0 1440 800" preserveAspectRatio="none">
+            <path d="M0 150 Q240 20 480 150 T960 150 T1440 150 V800 H0 Z"/>
+        </svg>
+        <svg class="swave swave--red" viewBox="0 0 1440 800" preserveAspectRatio="none">
+            <path d="M0 140 Q180 50 360 140 T720 140 T1080 140 T1440 140 V800 H0 Z"/>
+        </svg>
+    </div>
+
+    <div class="wrap special__content">
+
+        <div class="sec-head">
+            <h2 class="sec-title">SPECIAL LINK</h2>
+            <span class="sec-sub">特別リンク</span>
+        </div>
+
+        <ul class="special__cards">
+            <li><a href="#" class="sl-card"><img src="image/speciallink/fanletter.png" alt="AKB48 Website"></a></li>
+            <li><a href="#" class="sl-card"><img src="image/speciallink/handshake.png" alt="AKB48 Website"></a></li>
+            <li><a href="#" class="sl-card"><img src="image/speciallink/jkt48 theater.png" alt="AKB48 Website"></a></li>
+        </ul>
+
+        <div class="sec-head sec-head--light group-head">
+            <h2 class="sec-title">48 GROUP</h2>
+            <span class="sec-sub">48グループ</span>
+        </div>
+
+        <ul class="group-grid">
+    <li><a href="#" class="group-tile"><img src="image/48group/akb48.png" alt="AKB48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/ske48.png" alt="SKE48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/nmb48.png" alt="NMB48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/hkt48.png" alt="HKT48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/ngt48.png" alt="NGT48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/stu48.png" alt="STU48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/bnk48.png" alt="BNK48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/jkt48.png" alt="CGM48 Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/akb48tsh.png" alt="AKB48 Team SH Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/tpe48.jpg" alt="AKB48 Team TP Website"></a></li>
+    <li><a href="#" class="group-tile"><img src="image/48group/klp48.png" alt="KLP48 Website"></a></li>
+        </ul>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <nav class="footer__links" aria-label="Footer">
+        <a href="#">TOP</a>
+        <a href="#news">News</a>
+        <a href="#member">Member</a>
+        <a href="#">Apa Itu JKT48</a>
+        <a href="#">Apa Itu AKB48</a>
+        <a href="#">Pengenalan Produser</a>
+        <a href="#">Kontak</a>
+        <a href="#">Syarat dan Ketentuan</a>
+    </nav>
+
+    <div class="footer__social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="Instagram">ig</a>
+        <a href="#" aria-label="YouTube">yt</a>
+        <a href="#" aria-label="TikTok">tt</a>
+    </div>
+
+    <p class="footer__copy">Copyright © 2024 JKT48 Operation Team (PT. Indonesia Musik Nusantara) All Rights Reserved</p>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
